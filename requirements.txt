@@ -1,0 +1,42 @@
+# Phase 1 Art Generator — Python Dependencies
+#
+# INSTALL ORDER (critical for CUDA support):
+#   1. pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+#   2. pip install xformers --index-url https://download.pytorch.org/whl/cu124
+#   3. pip install -r requirements.txt
+#
+# The PyTorch + xformers must be installed from the cu124 index FIRST,
+# then the remaining packages from PyPI.
+
+# Core PyTorch with CUDA 12.4 (RTX 4060)
+# NOTE: Install separately via step 1 above; listed here for reference only.
+# torch>=2.6.0
+# torchvision
+# torchaudio
+
+
+# Hugging Face Ecosystem
+diffusers>=0.28.0
+transformers>=4.40.0
+accelerate>=0.29.0
+peft>=0.11.0
+safetensors
+
+# VRAM Optimization (CRITICAL for 8 GB)
+# NOTE: xformers must be installed from cu124 index (step 2 above)
+# xformers>=0.0.26
+bitsandbytes>=0.43.1
+
+# Image Processing
+Pillow
+opencv-python
+numpy
+
+# Utilities
+tqdm
+matplotlib
+
+# Notebook Support
+jupyter
+ipykernel
+notebook

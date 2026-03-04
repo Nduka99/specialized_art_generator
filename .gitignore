@@ -1,0 +1,44 @@
+# =============================================
+# PROPRIETARY IP — Never commit original art or generated outputs
+# =============================================
+Art/
+outputs/
+*.safetensors
+*.ckpt
+
+# =============================================
+# LARGE BINARY REFERENCES — Re-downloadable, too large for Git
+# =============================================
+References/
+
+# =============================================
+# ENVIRONMENT & EXTERNAL DEPENDENCIES — Reproducible from instructions
+# =============================================
+venv/
+ComfyUI/
+training/sd-scripts/
+
+# =============================================
+# PYTHON ARTIFACTS
+# =============================================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# =============================================
+# JUPYTER NOTEBOOK ARTIFACTS
+# =============================================
+.ipynb_checkpoints/
+
+# =============================================
+# OS & EDITOR ARTIFACTS
+# =============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
