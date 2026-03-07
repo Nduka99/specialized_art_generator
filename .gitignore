@@ -2,6 +2,7 @@
 # PROPRIETARY IP — Never commit original art or generated outputs
 # =============================================
 Art/
+training/dataset/
 outputs/
 *.safetensors
 *.ckpt
