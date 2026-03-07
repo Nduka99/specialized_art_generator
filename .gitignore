@@ -1,4 +1,12 @@
 # =============================================
+# SENSITIVE DOCS — Plans, research notes, project docs
+# A comprehensive README will be created at project completion
+# =============================================
+*.md
+!README.md
+!.agents/**/*.md
+
+# =============================================
 # PROPRIETARY IP — Never commit original art or generated outputs
 # =============================================
 Art/
