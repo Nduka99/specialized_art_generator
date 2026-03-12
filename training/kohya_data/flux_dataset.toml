@@ -1,0 +1,13 @@
+[general]
+caption_extension = ".txt"
+shuffle_caption = false
+
+[[datasets]]
+resolution = [512, 512]
+batch_size = 1
+enable_bucket = true
+bucket_no_upscale = true
+
+  [[datasets.subsets]]
+  image_dir = "c:/Users/nwagb/Desktop/Deep Learning/phase1_art_generator/training/kohya_data/img/1_nwagbstyle"
+  num_repeats = 3

@@ -1,0 +1,40 @@
+[model_arguments]
+pretrained_model_name_or_path = "c:\\Users\\nwagb\\Desktop\\Deep Learning\\phase1_art_generator\\models\\flux1-dev"
+
+[additional_network_arguments]
+no_half_vae = true
+network_module = "networks.lora_flux"
+network_dim = 32
+network_alpha = 16
+network_train_unet_only = true
+network_args = [ "conv_dim=32", "conv_alpha=16", "algo=dora",]
+
+[optimizer_arguments]
+optimizer_type = "AdamW8bit"
+learning_rate = 0.0001
+max_grad_norm = 1.0
+lr_scheduler = "cosine"
+lr_warmup_steps = 100
+
+[dataset_arguments]
+max_resolution = "1024,1024"
+batch_size = 1
+enable_bucket = true
+bucket_no_upscale = true
+cache_latents = true
+cache_latents_to_disk = true
+cache_text_encoder_outputs = true
+cache_text_encoder_outputs_to_disk = true
+
+[training_arguments]
+output_dir = "c:\\Users\\nwagb\\Desktop\\Deep Learning\\phase1_art_generator\\training\\kohya_data\\model"
+output_name = "nwagb_flux_v1"
+save_every_n_epochs = 5
+max_train_epochs = 15
+mixed_precision = "bf16"
+save_precision = "bf16"
+gradient_checkpointing = true
+gradient_accumulation_steps = 4
+xformers = true
+fp8_base = true
+blocks_to_swap = 10

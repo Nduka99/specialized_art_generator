@@ -5,13 +5,22 @@
 *.md
 !README.md
 !.agents/**/*.md
+Robust_Art_generator_Implementation_Plan
 
 # =============================================
 # PROPRIETARY IP — Never commit original art or generated outputs
 # =============================================
 Art/
 training/dataset/
+training/kohya_data/img/
+training/kohya_data/model/
+training/kohya_data/log/
 outputs/
+
+# =============================================
+# TRAINING CACHE FILES — Large, regenerable from source images
+# =============================================
+*.npz
 *.safetensors
 *.ckpt
 
@@ -19,6 +28,7 @@ outputs/
 # LARGE BINARY REFERENCES — Re-downloadable, too large for Git
 # =============================================
 References/
+models/
 
 # =============================================
 # ENVIRONMENT & EXTERNAL DEPENDENCIES — Reproducible from instructions
